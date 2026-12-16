@@ -2,6 +2,14 @@
 
 Test your data first, then find out why a number dropped, and how far to trust the answer.
 
+**Live:** https://hunglee2508-ui.github.io/data-checker/ (sample data loads on open, nothing to install)
+
+<p>
+  <img src="docs/screenshots/overview.png" alt="Overview: the headline finding with its trust score" width="32%">
+  <img src="docs/screenshots/test.png" alt="Test: every table, metric and report sorted into trust, fix or delete" width="32%">
+  <img src="docs/screenshots/analyse.jpg" alt="Analyse: why cafe revenue dropped" width="32%">
+</p>
+
 Data Checker is a single-page web app that runs entirely in the browser. You load CSV tables, metric formulas and a list of reports. It checks the data for problems, sorts every table, metric and report into **trust**, **fix** or **delete**, and then explains why a metric moved, with a trust score on every finding and a trace-back on every number.
 
 Nothing is uploaded anywhere. All the work happens on your own computer.
@@ -52,7 +60,7 @@ Tap any underlined number and a drawer opens showing how it was made: every form
 
 The sample data is a made-up group of Sydney cafes with about 13 weeks of orders this year and the same weeks last year. I planted problems in it to check the app catches them:
 
-- **The drop:** cafe revenue ran about 11% under expected for 2 weeks from 19 Oct. Around 95% of the loss is the Android app, starting the day after the Android v4.2 release (20 Oct), and it recovers after the v4.2.1 hotfix (3 Nov). Trust is high because the rows behind it are clean.
+- **The drop:** cafe revenue ran 11.3% under expected for 2 weeks from 19 Oct. Around 95% of the loss is the Android app, starting the day after the Android v4.2 release (20 Oct), and it recovers after the v4.2.1 hotfix (3 Nov). Trust is high because the rows behind it are clean.
 - **A promo:** a 2-for-1 coffee promo from 14 to 20 Sep lifts orders. It's in the events list, so the lift can be matched to the promo.
 - **A missing day:** no orders at all on 23 Sep.
 - **Duplicates:** a batch of Bondi orders from 3 Nov was re-exported, so 37 orders appear twice.
@@ -106,7 +114,7 @@ To run them, open the app and click **Run tests** at the bottom of the page. The
 
 ## Run it
 
-Download `index.html` and open it in any modern browser. That's it. The app loads with sample data, so you can take the tour straight away.
+Open the [live version](https://hunglee2508-ui.github.io/data-checker/), or download `index.html` and open it in any modern browser. That's it. The app loads with sample data, so you can take the tour straight away.
 
 To try your own data, go to **1 · Load**, add your CSV files and formulas, then work through the tabs.
 
